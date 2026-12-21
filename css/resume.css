@@ -1,0 +1,20 @@
+.resume-button {
+    display: inline-block;
+    background-color: #24364B;
+    color: white;
+    padding: 12px 24px;
+    border-radius: 5px;
+    text-decoration: none;
+    font-size: 14px;
+    transition: 0.3s ease;
+}
+
+    .resume-button:hover {
+        background-color: #B08D57;
+        transform: translateY(-2px);
+    }
+.resume-container {
+    display: flex;
+    justify-content: center;
+    padding: 40px 20px;
+}

@@ -1,0 +1,248 @@
+
+/* =====================================
+   HOMEPAGE - GENERAL
+===================================== */
+
+.main-header {
+    background-color: #252b35;
+    padding: 0 8%;
+}
+
+.navbar {
+    max-width: 1200px;
+    min-height: 80px;
+    margin: auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 25px;
+}
+
+.logo {
+    color: #ffffff;
+    text-decoration: none;
+    font-family: Georgia, serif;
+    font-size: 25px;
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+
+    .logo span,
+    .hero h1 span,
+    .main-footer h3 span {
+        color: #d6b99a;
+    }
+
+.nav-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 25px;
+    list-style: none;
+}
+
+    .nav-links a {
+        color: #e5e5e5;
+        text-decoration: none;
+        font-size: 14px;
+        transition: 0.3s;
+    }
+
+        .nav-links a:hover,
+        .nav-links a.active {
+            color: #d6b99a;
+        }
+
+
+/* =====================================
+   HERO SECTION
+===================================== */
+
+.hero {
+    max-width: 1200px;
+    min-height: 650px;
+    margin: auto;
+    padding: 75px 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 70px;
+}
+
+.hero-content {
+    flex: 1;
+    max-width: 600px;
+}
+
+.hero-subtitle,
+.section-subtitle {
+    color: #b58a65;
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 3px;
+    margin-bottom: 15px;
+}
+
+.hero h1 {
+    font-family: Georgia, serif;
+    color: #252b35;
+    font-size: clamp(45px, 6vw, 68px);
+    line-height: 1.15;
+    margin-bottom: 15px;
+}
+
+.hero h2 {
+    font-size: 23px;
+    color: #b58a65;
+    margin-bottom: 25px;
+    font-weight: 500;
+}
+
+.hero-description {
+    color: #707070;
+    font-size: 16px;
+    margin-bottom: 18px;
+    line-height: 1.8;
+}
+
+
+/* =====================================
+   BUTTONS
+===================================== */
+
+.hero-buttons {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin-top: 30px;
+}
+
+.btn {
+    display: inline-block;
+    padding: 13px 23px;
+    border-radius: 5px;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.btn-primary {
+    background-color: #252b35;
+    color: white;
+    border: 1px solid #252b35;
+}
+
+    .btn-primary:hover {
+        background-color: #b58a65;
+        border-color: #b58a65;
+    }
+
+.btn-secondary {
+    color: #252b35;
+    border: 1px solid #252b35;
+}
+
+    .btn-secondary:hover {
+        background-color: #252b35;
+        color: white;
+    }
+
+
+
+
+
+/* =====================================
+   FOOTER
+===================================== */
+
+.main-footer {
+    background-color: #252b35;
+    color: white;
+    text-align: center;
+    padding: 35px 20px;
+}
+
+    .main-footer h3 {
+        font-family: Georgia, serif;
+        font-size: 24px;
+        margin-bottom: 8px;
+    }
+
+    .main-footer p {
+        color: #c9c9c9;
+        font-size: 13px;
+        margin: 8px;
+    }
+
+    .main-footer .copyright {
+        margin-top: 20px;
+        font-size: 12px;
+    }
+
+
+/* =====================================
+   RESPONSIVE DESIGN
+===================================== */
+
+@media screen and (max-width: 850px) {
+
+    .navbar {
+        flex-direction: column;
+        padding: 20px 0;
+    }
+
+    .nav-links {
+        justify-content: center;
+        gap: 15px;
+    }
+
+    .hero {
+        flex-direction: column-reverse;
+        text-align: center;
+        padding: 55px 25px;
+        gap: 45px;
+    }
+
+    .hero-image {
+        width: 280px;
+        height: 340px;
+    }
+
+    .hero-buttons {
+        justify-content: center;
+    }
+
+    .hero-education {
+        text-align: left;
+        display: inline-block;
+    }
+}
+
+@media screen and (max-width: 550px) {
+
+    .skills-preview {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .hero h1 {
+        font-size: 43px;
+    }
+
+    .hero h2 {
+        font-size: 19px;
+    }
+
+    .section-heading h2,
+    .home-contact h2 {
+        font-size: 28px;
+    }
+
+    .nav-links {
+        gap: 12px;
+    }
+
+        .nav-links a {
+            font-size: 12px;
+        }
+}
+
